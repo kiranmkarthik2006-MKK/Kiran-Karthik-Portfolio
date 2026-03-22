@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>M. Kiran Karthik — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="starfield"></canvas>
+
+<nav>
+  <a class="nav-logo" href="#hero">MKK.</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#recommendations">Recommendations</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+
+<div class="mobile-menu" id="mobile-menu">
+  <a href="#about" class="mobile-link">About</a>
+  <a href="#projects" class="mobile-link">Projects</a>
+  <a href="#experience" class="mobile-link">Experience</a>
+  <a href="#skills" class="mobile-link">Skills</a>
+  <a href="#recommendations" class="mobile-link">Recommendations</a>
+  <a href="#contact" class="mobile-link">Contact</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="sec-in">
+    <div class="hero-eyebrow">Available for Internships · 2026</div>
+    <h1>Hello, I'm <span class="hero-name">M. Kiran Karthik</span></h1>
+    <p class="hero-quote">"Curious to learn, driven to solve, ready to contribute."</p>
+    <a href="#contact" class="btn-primary"><span>Get in Touch ↗</span></a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="sec-in">
+    <div class="sec-hdr">
+      <span class="sec-num">01</span>
+      <div class="sec-hdr-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg></div>
+      <h2 class="sec-ttl">About Me</h2>
+      <div class="sec-line"></div>
+    </div>
+    <div class="about-text">
+      <p>A second-year B.Com (Hons) student at Hansraj College, one of India's top commerce institutions, with a strong foundation in finance, business, and problem-solving. With hands-on experience through internships and projects, brings a practical, problem-solving approach and a strong willingness to learn, adapt, and contribute.</p>
+      <div class="about-details">
+        <div class="detail-row"><span class="detail-key">Degree</span><span class="detail-val">B.Com (Hons) — Hansraj College, University of Delhi</span></div>
+        <div class="detail-row"><span class="detail-key">Year</span><span class="detail-val">2nd Year · Graduating 2027</span></div>
+        <div class="detail-row"><span class="detail-key">Location</span><span class="detail-val">Delhi, India</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="sec-in">
+    <div class="sec-hdr">
+      <span class="sec-num">02</span>
+      <div class="sec-hdr-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></div>
+      <h2 class="sec-ttl">Projects</h2>
+      <div class="sec-line"></div>
+    </div>
+    <div class="projects-grid">
+
+      <!-- Project 1: Excel Sales Analysis -->
+      <div class="project-card">
+        <div class="project-thumb">
+          <svg viewBox="0 0 320 160" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+            <rect width="320" height="160" fill="rgba(18,10,32,0.85)"/>
+            <!-- grid lines -->
+            <line x1="0" y1="40" x2="320" y2="40" stroke="rgba(167,139,250,0.1)" stroke-width="1"/>
+            <line x1="0" y1="80" x2="320" y2="80" stroke="rgba(167,139,250,0.1)" stroke-width="1"/>
+            <line x1="0" y1="120" x2="320" y2="120" stroke="rgba(167,139,250,0.1)" stroke-width="1"/>
+            <line x1="64" y1="0" x2="64" y2="160" stroke="rgba(167,139,250,0.1)" stroke-width="1"/>
+            <line x1="128" y1="0" x2="128" y2="160" stroke="rgba(167,139,250,0.1)" stroke-width="1"/>
+            <line x1="192" y1="0" x2="192" y2="160" stroke="rgba(167,139,250,0.1)" stroke-width="1"/>
+            <line x1="256" y1="0" x2="256" y2="160" stroke="rgba(167,139,250,0.1)" stroke-width="1"/>
+            <!-- bars -->
+            <rect x="30" y="90" width="28" height="50" rx="2" fill="rgba(124,58,237,0.45)"/>
+            <rect x="78" y="68" width="28" height="72" rx="2" fill="rgba(124,58,237,0.58)"/>
+            <rect x="126" y="50" width="28" height="90" rx="2" fill="rgba(167,139,250,0.65)"/>
+            <rect x="174" y="36" width="28" height="104" rx="2" fill="rgba(196,181,253,0.72)"/>
+            <rect x="222" y="55" width="28" height="85" rx="2" fill="rgba(124,58,237,0.52)"/>
+            <rect x="270" y="44" width="28" height="96" rx="2" fill="rgba(167,139,250,0.6)"/>
+            <!-- trend line -->
+            <polyline points="44,95 92,72 140,53 188,40 236,58 284,47" fill="none" stroke="#A78BFA" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- dots on trend -->
+            <circle cx="44" cy="95" r="3.5" fill="#A78BFA"/>
+            <circle cx="92" cy="72" r="3.5" fill="#A78BFA"/>
+            <circle cx="140" cy="53" r="3.5" fill="#A78BFA"/>
+            <circle cx="188" cy="40" r="3.5" fill="#C4B5FD"/>
+            <circle cx="236" cy="58" r="3.5" fill="#A78BFA"/>
+            <circle cx="284" cy="47" r="3.5" fill="#A78BFA"/>
+            <!-- Excel X badge -->
+            <rect x="258" y="8" width="52" height="28" rx="4" fill="rgba(124,58,237,0.3)" stroke="rgba(167,139,250,0.5)" stroke-width="1"/>
+            <text x="284" y="27" font-family="Arial Black,Arial" font-size="16" font-weight="900" fill="#C4B5FD" text-anchor="middle">X</text>
+          </svg>
+        </div>
+        <span class="project-tag">Data &amp; Analytics</span>
+        <h3 class="project-title">Sales Analysis Model</h3>
+        <p class="project-desc">Excel-based sales analytics dashboard using pivot tables to analyze customers, products, and sales trends for Kiran K Stores — built for data-driven decision making.</p>
+        <div class="project-tech"><span class="tech-pill">Excel</span><span class="tech-pill">Pivot Tables</span><span class="tech-pill">Dashboards</span></div>
+        <a href="#" id="xlsxBtn" class="project-link">View File ↗</a>
+      </div>
+
+      <!-- Project 2: H&M Case Study -->
+      <div class="project-card">
+        <div class="project-thumb">
+          <svg viewBox="0 0 320 160" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+            <rect width="320" height="160" fill="rgba(18,10,32,0.85)"/>
+            <!-- subtle radial glow -->
+            <circle cx="160" cy="80" r="90" fill="url(#hmGlow)"/>
+            <defs>
+              <radialGradient id="hmGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="rgba(124,58,237,0.18)"/>
+                <stop offset="100%" stop-color="rgba(0,0,0,0)"/>
+              </radialGradient>
+            </defs>
+            <!-- Outer circle ring -->
+            <circle cx="160" cy="80" r="62" fill="none" stroke="rgba(167,139,250,0.22)" stroke-width="1.5"/>
+            <circle cx="160" cy="80" r="54" fill="rgba(124,58,237,0.1)" stroke="rgba(167,139,250,0.12)" stroke-width="0.8"/>
+            <!-- H&M logotype — clean purple mono -->
+            <text x="106" y="98" font-family="Arial Black,Arial" font-size="44" font-weight="900" fill="#C4B5FD" letter-spacing="-2">H</text>
+            <text x="148" y="94" font-family="Arial Black,Arial" font-size="30" font-weight="900" fill="#A78BFA" letter-spacing="-1">&amp;</text>
+            <text x="170" y="98" font-family="Arial Black,Arial" font-size="44" font-weight="900" fill="#C4B5FD" letter-spacing="-2">M</text>
+            <!-- tag line -->
+            <text x="160" y="126" font-family="Arial,sans-serif" font-size="8.5" font-weight="400" fill="rgba(196,181,253,0.6)" text-anchor="middle" letter-spacing="2.5">GREEN STRATEGY</text>
+          </svg>
+        </div>
+        <span class="project-tag">Strategy · Consulting</span>
+        <h3 class="project-title">H&amp;M: Green Manufacturing Strategy</h3>
+        <p class="project-desc">Sustainability case study on H&amp;M, analyzing practices and proposing actionable solutions for improved business and ethical performance across the supply chain.</p>
+        <div class="project-tech"><span class="tech-pill">Strategy</span><span class="tech-pill">ESG</span><span class="tech-pill">Canva</span></div>
+        <a href="#" id="hmCaseBtn" class="project-link">View Project ↗</a>
+      </div>
+
+      <!-- Project 3: BlackBerry -->
+      <div class="project-card">
+        <div class="project-thumb">
+          <svg viewBox="0 0 320 160" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+            <rect width="320" height="160" fill="rgba(18,10,32,0.85)"/>
+            <defs>
+              <radialGradient id="bbGlow" cx="50%" cy="48%" r="50%">
+                <stop offset="0%" stop-color="rgba(124,58,237,0.2)"/>
+                <stop offset="100%" stop-color="rgba(0,0,0,0)"/>
+              </radialGradient>
+            </defs>
+            <circle cx="160" cy="76" r="80" fill="url(#bbGlow)"/>
+            <!-- BB pill shape (BlackBerry logo outline) -->
+            <rect x="88" y="44" width="144" height="64" rx="32" fill="rgba(124,58,237,0.15)" stroke="rgba(167,139,250,0.35)" stroke-width="1.5"/>
+            <!-- Left B letterform -->
+            <rect x="106" y="58" width="8" height="36" rx="2" fill="#A78BFA"/>
+            <path d="M114 58 Q130 58 130 67 Q130 76 114 76 Z" fill="#A78BFA"/>
+            <path d="M114 76 Q132 76 132 85 Q132 94 114 94 Z" fill="#A78BFA"/>
+            <!-- Right B letterform -->
+            <rect x="138" y="58" width="8" height="36" rx="2" fill="#C4B5FD"/>
+            <path d="M146 58 Q162 58 162 67 Q162 76 146 76 Z" fill="#C4B5FD"/>
+            <path d="M146 76 Q164 76 164 85 Q164 94 146 94 Z" fill="#C4B5FD"/>
+            <!-- keyboard dots row 1 -->
+            <circle cx="182" cy="64" r="3" fill="rgba(167,139,250,0.55)"/>
+            <circle cx="194" cy="64" r="3" fill="rgba(167,139,250,0.55)"/>
+            <circle cx="206" cy="64" r="3" fill="rgba(167,139,250,0.55)"/>
+            <!-- keyboard dots row 2 -->
+            <circle cx="182" cy="76" r="3" fill="rgba(196,181,253,0.5)"/>
+            <circle cx="194" cy="76" r="3" fill="rgba(196,181,253,0.5)"/>
+            <circle cx="206" cy="76" r="3" fill="rgba(196,181,253,0.5)"/>
+            <!-- keyboard dots row 3 -->
+            <circle cx="182" cy="88" r="3" fill="rgba(167,139,250,0.45)"/>
+            <circle cx="194" cy="88" r="3" fill="rgba(167,139,250,0.45)"/>
+            <circle cx="206" cy="88" r="3" fill="rgba(167,139,250,0.45)"/>
+            <!-- label -->
+            <text x="160" y="130" font-family="Arial,sans-serif" font-size="8.5" font-weight="400" fill="rgba(196,181,253,0.6)" text-anchor="middle" letter-spacing="2.5">BRAND REVIVAL</text>
+          </svg>
+        </div>
+        <span class="project-tag">Marketing · Strategy</span>
+        <h3 class="project-title">Reimagining BlackBerry Mobile</h3>
+        <p class="project-desc">Brand revival strategy for BlackBerry — repositioning, target segment identification, and a go-to-market plan for re-entry into the modern smartphone landscape.</p>
+        <div class="project-tech"><span class="tech-pill">Marketing</span><span class="tech-pill">Branding</span><span class="tech-pill">Canva</span></div>
+        <a href="#" id="bbCaseBtn" class="project-link">View Project ↗</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="sec-in">
+    <div class="sec-hdr">
+      <span class="sec-num">03</span>
+      <div class="sec-hdr-icon"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/></svg></div>
+      <h2 class="sec-ttl">Experience</h2>
+      <div class="sec-line"></div>
+    </div>
+    <div class="timeline">
+
+      <!-- Deloitte -->
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-meta"><span class="timeline-period">Feb 2025 — Sep 2025</span><span class="timeline-badge">Audit &amp; Assurance</span></div>
+        <h3 class="timeline-title">Audit and Assurance Intern</h3>
+        <div class="timeline-company">
+          <span class="co-badge">
+            <svg viewBox="0 0 100 24" xmlns="http://www.w3.org/2000/svg" height="22" width="auto">
+              <rect width="100" height="24" rx="5" fill="rgba(124,58,237,0.14)" stroke="rgba(167,139,250,0.3)" stroke-width="0.8"/>
+              <text x="10" y="16.5" font-family="Arial,sans-serif" font-size="11.5" font-weight="700" fill="#C4B5FD" letter-spacing="0.2">deloitte</text>
+              <circle cx="90" cy="12" r="5" fill="#A78BFA" opacity="0.85"/>
+            </svg>
+          </span>
+          Deloitte Pvt. Ltd. · Full Time – Hybrid
+        </div>
+        <div class="exp-col-headers"><span class="exp-col-label">Context</span><span class="exp-col-label">Challenge &amp; Action</span><span class="exp-col-label">Impact</span></div>
+        <div class="exp-boxes">
+          <div class="exp-box">During my internship at Deloitte, I worked on audits for clients in the fintech and financial services space, including Circle Internet Financial and TriNet Group. The role involved working with complex financial data, audit procedures, and high-volume reconciliations.</div>
+          <div class="exp-box">At Circle, I dealt with intercompany transactions across five subsidiaries, analyzed transaction flows, and supported cash reserve verification. At TriNet, I handled over 120 financial tie-outs and cross-verifications, systematically identifying discrepancies to support audit processes.</div>
+          <div class="exp-box">Strengthened the accuracy and reliability of financial reporting during audits while improving efficiency in reconciliation processes. Gained hands-on exposure to the fintech ecosystem and how digital asset companies operate within a regulated audit framework.</div>
+        </div>
+      </div>
+
+      <!-- Noble Citizen Foundation -->
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-meta"><span class="timeline-period">May 2025 — Sep 2025</span><span class="timeline-badge">Marketing</span></div>
+        <h3 class="timeline-title">Marketing Team Leader</h3>
+        <div class="timeline-company">
+          <span class="co-badge">
+            <svg viewBox="0 0 130 24" xmlns="http://www.w3.org/2000/svg" height="22" width="auto">
+              <rect width="130" height="24" rx="5" fill="rgba(124,58,237,0.14)" stroke="rgba(167,139,250,0.3)" stroke-width="0.8"/>
+              <!-- shield icon -->
+              <path d="M10 5 L10 14 Q10 18 14 19.5 Q18 18 18 14 L18 5 Z" fill="none" stroke="#A78BFA" stroke-width="1.4" stroke-linejoin="round"/>
+              <path d="M12 11 L13.5 13 L17 9" fill="none" stroke="#C4B5FD" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="24" y="16.5" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#C4B5FD" letter-spacing="0.1">Noble Citizen Fdn</text>
+            </svg>
+          </span>
+          Noble Citizen Foundation · Part Time – Hybrid
+        </div>
+        <div class="exp-col-headers"><span class="exp-col-label">Context</span><span class="exp-col-label">Challenge &amp; Action</span><span class="exp-col-label">Impact</span></div>
+        <div class="exp-boxes">
+          <div class="exp-box">Led the planning and execution of the Indo–Russia–Uzbek Belt Wrestling Championship hosted by NCF in coordination with Khelo India, responsible for budgeting, marketing, and coordination for an international event.</div>
+          <div class="exp-box">Managed a limited budget while ensuring strong visibility. Led a 10-member team for marketing and outreach. Handled communication with foreign players by coordinating with translators and simplifying communications for smooth operations.</div>
+          <div class="exp-box">The event was successfully executed within budget and received strong visibility and participation. Developed practical skills in team management, problem-solving, and handling real-world challenges in a fast-paced environment.</div>
+        </div>
+      </div>
+
+      <!-- Ferns and Petals -->
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-meta"><span class="timeline-period">April 2025 — May 2025</span><span class="timeline-badge">Sales &amp; Operations</span></div>
+        <h3 class="timeline-title">Sales and Operations Intern</h3>
+        <div class="timeline-company">
+          <span class="co-badge">
+            <svg viewBox="0 0 118 24" xmlns="http://www.w3.org/2000/svg" height="22" width="auto">
+              <rect width="118" height="24" rx="5" fill="rgba(124,58,237,0.14)" stroke="rgba(167,139,250,0.3)" stroke-width="0.8"/>
+              <!-- flower petals icon -->
+              <circle cx="12" cy="12" r="3" fill="#A78BFA" opacity="0.55"/>
+              <circle cx="12" cy="6"  r="2.2" fill="#C4B5FD" opacity="0.7"/>
+              <circle cx="12" cy="18" r="2.2" fill="#C4B5FD" opacity="0.7"/>
+              <circle cx="6"  cy="9"  r="2.2" fill="#A78BFA" opacity="0.65"/>
+              <circle cx="18" cy="9"  r="2.2" fill="#A78BFA" opacity="0.65"/>
+              <circle cx="6"  cy="15" r="2.2" fill="#A78BFA" opacity="0.55"/>
+              <circle cx="18" cy="15" r="2.2" fill="#A78BFA" opacity="0.55"/>
+              <text x="26" y="16.5" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#C4B5FD" letter-spacing="0.1">Ferns &amp; Petals</text>
+            </svg>
+          </span>
+          Ferns and Petals Pvt. Ltd. · Full Time – Offline
+        </div>
+        <div class="exp-col-headers"><span class="exp-col-label">Context</span><span class="exp-col-label">Challenge &amp; Action</span><span class="exp-col-label">Impact</span></div>
+        <div class="exp-boxes">
+          <div class="exp-box">Worked across both sales and operations, handling customer interactions, tracking performance, and supporting day-to-day execution in a fast-paced retail environment.</div>
+          <div class="exp-box">Managed multiple responsibilities simultaneously while maintaining accuracy. Maintained daily sales and customer data in Excel, tailored product pitches to improve conversions, and balanced tasks across sales and operations for smooth workflow.</div>
+          <div class="exp-box">Achieved over 120 successful sales by improving customer conversion, while ensuring accurate reporting and efficient execution. Built strong multitasking, communication, and data-handling skills in a dynamic work setting.</div>
+        </div>
+      </div>
+
+      <!-- Studifysuccess -->
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-meta"><span class="timeline-period">April 2025 — May 2025</span><span class="timeline-badge">Digital Marketing</span></div>
+        <h3 class="timeline-title">Digital Marketing Intern</h3>
+        <div class="timeline-company">
+          <span class="co-badge">
+            <svg viewBox="0 0 126 24" xmlns="http://www.w3.org/2000/svg" height="22" width="auto">
+              <rect width="126" height="24" rx="5" fill="rgba(124,58,237,0.14)" stroke="rgba(167,139,250,0.3)" stroke-width="0.8"/>
+              <!-- graduation cap icon -->
+              <polygon points="12,8 6,12 12,16 18,12" fill="#A78BFA" opacity="0.85"/>
+              <line x1="18" y1="12" x2="18" y2="18" stroke="#C4B5FD" stroke-width="1.5" stroke-linecap="round"/>
+              <text x="26" y="16.5" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#C4B5FD" letter-spacing="0.1">Studifysuccess</text>
+            </svg>
+          </span>
+          Studifysuccess Pvt. Ltd. · Part Time – Online
+        </div>
+        <div class="exp-col-headers"><span class="exp-col-label">Context</span><span class="exp-col-label">Challenge &amp; Action</span><span class="exp-col-label">Impact</span></div>
+        <div class="exp-boxes">
+          <div class="exp-box">Worked on marketing and outreach initiatives, focusing on creating content and supporting campaign execution to improve engagement for the organization.</div>
+          <div class="exp-box">Driving engagement within limited resources: designed creatives like reels, posters and presentations, supported cold calling and promotions, and collaborated on campaign planning, keywords, and slogans to increase the company's online exposure.</div>
+          <div class="exp-box">Contributed to a 20% increase in engagement while building practical skills in content creation, campaign planning, and executing marketing strategies effectively.</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="sec-in">
+    <div class="sec-hdr">
+      <span class="sec-num">04</span>
+      <div class="sec-hdr-icon"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      <h2 class="sec-ttl">Skills</h2>
+      <div class="sec-line"></div>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-category">
+        <div class="skill-cat-title">Finance &amp; Business</div>
+        <ul class="skill-list">
+          <li class="skill-item">Auditing</li>
+          <li class="skill-item">Financial Analysis</li>
+          <li class="skill-item">Business Analysis</li>
+          <li class="skill-item">Strategy</li>
+          <li class="skill-item">Marketing</li>
+        </ul>
+      </div>
+      <div class="skill-category">
+        <div class="skill-cat-title">Digital &amp; Tools</div>
+        <ul class="skill-list">
+          <li class="skill-item">Digital Marketing</li>
+          <li class="skill-item">Excel</li>
+          <li class="skill-item">Tally Prime</li>
+          <li class="skill-item">Canva</li>
+          <li class="skill-item">Video Editing</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RECOMMENDATIONS -->
+<section id="recommendations">
+  <div class="sec-in">
+    <div class="sec-hdr">
+      <span class="sec-num">05</span>
+      <div class="sec-hdr-icon"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+      <h2 class="sec-ttl">Recommendations</h2>
+      <div class="sec-line"></div>
+    </div>
+    <div class="rec-grid">
+      <div class="rec-card">
+        <span class="rec-quote-mark">"</span>
+        <p class="rec-text">Kiran Karthik demonstrated an exceptional work ethic, a willingness to learn and take on new challenges, and a strong attention to detail. They consistently produced high-quality work and were always eager to take on additional responsibilities. Their positive attitude and enthusiasm for their work made them a valuable member of our team.</p>
+        <div class="rec-author-row">
+          <div><div class="rec-name">Abhishek</div><div class="rec-role">CEO · Studifysuccess</div></div>
+          <a href="#" id="lorStudify" class="rec-more-btn">More Info ↗</a>
+        </div>
+      </div>
+      <div class="rec-card">
+        <span class="rec-quote-mark">"</span>
+        <p class="rec-text">He contributed significantly to the successful planning and execution of various community-based initiatives and campaigns. His dedication, teamwork, and proactive approach have made a meaningful impact on our goals. I strongly recommend Kiran for any opportunity he chooses to undertake.</p>
+        <div class="rec-author-row">
+          <div><div class="rec-name">Jestin Anthony</div><div class="rec-role">Chairperson · Noble Citizen Foundation</div></div>
+          <a href="#" id="lorNCF" class="rec-more-btn">More Info ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER / CONTACT -->
+<footer id="contact">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <p style="font-family:var(--mono);font-size:0.63rem;text-transform:uppercase;letter-spacing:0.16em;color:var(--p1);margin-bottom:0.75rem;">06 — Let's Connect</p>
+        <h2 class="footer-heading">Open to<br><span>opportunities.</span></h2>
+      </div>
+      <div class="footer-contact-links">
+        <a href="mailto:kirankarthik2006@gmail.com">✉ kirankarthik2006@gmail.com</a>
+        <a href="tel:+919391283781">✆ +91 93912 83781</a>
+        <a href="https://www.linkedin.com/in/m-kiran-karthik" target="_blank">in linkedin.com/in/m-kiran-karthik</a>
+        <a href="#" id="resumeBtn" class="resume-btn">↗ View Resume</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy">© 2026 M. Kiran Karthik · Built with purpose.</span>
+      <div class="footer-socials">
+        <a href="https://www.linkedin.com/in/m-kiran-karthik" target="_blank">LinkedIn</a>
+        <a href="mailto:kirankarthik2006@gmail.com">Email</a>
+        <a href="#" id="resumeBtn2">Resume</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
